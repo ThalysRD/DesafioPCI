@@ -1,0 +1,111 @@
+.clock-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.circle {
+  position: relative;
+  width: 700px;
+  height: 700px;
+  background-color: #ffffff;
+  border: 8px solid black;
+  border-radius: 50%;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.hour {
+  position: absolute;
+  font-size: 32px;
+  font-weight: bold;
+  color: #000000;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  transform: translate(-50%, -50%);
+}
+
+.hour1  { top: 14%; left: 71%; }
+.hour2  { top: 28%; left: 86%; }
+.hour3  { top: 50%; left: 93%; }
+.hour4  { top: 71%; left: 87%; }
+.hour5  { top: 85%; left: 71%; }
+.hour6  { top: 90%; left: 50%; }
+.hour7  { top: 85%; left: 29%; }
+.hour8  { top: 71%; left: 14%; }
+.hour9  { top: 50%; left: 8%; }
+.hour10 { top: 29%; left: 15%; }
+.hour11 { top: 13%; left: 29%; }
+.hour12 { top: 8%; left: 50%; }
+
+/* Marcações de minutos */
+.minute-mark {
+  position: absolute;
+  width: 2px;
+  height: 15px;
+  background-color: #666;
+  top: 10px;
+  left: 50%;
+  margin-left: -1px;
+  transform-origin: center 340px;
+}
+
+/* Marcações das horas (múltiplos de 5) */
+.hour-mark {
+  width: 4px;
+  height: 25px;
+  background-color: #333;
+  margin-left: -2px;
+}
+
+/* Centro do relógio */
+.center-dot {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 20px;
+  height: 20px;
+  background-color: #333;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 10;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+/* Estilo base para todos os ponteiros */
+.hand {
+  position: absolute;
+  bottom: 50%;
+  left: 50%;
+  transform-origin: bottom center;
+  background-color: white;
+  border-radius: 10px 10px 0 0;
+  box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s cubic-bezier(0.4, 0.0, 0.2, 1);
+}
+
+/* Ponteiro das horas */
+.hour-hand {
+  width: 12px;
+  height: 180px;
+  background-color: white;
+  margin-left: -6px;
+  z-index: 3;
+}
+
+/* Ponteiro dos minutos */
+.minute-hand {
+  width: 8px;
+  height: 240px;
+  background-color: #f1f1f1;
+  margin-left: -4px;
+  z-index: 2;
+}
+
+/* Ponteiro dos segundos */
+.second-hand {
+  width: 4px;
+  height: 280px;
+  background-color: #e74c3c;
+  margin-left: -2px;
+  z-index: 1;
+}
